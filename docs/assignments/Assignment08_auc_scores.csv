@@ -1,0 +1,4 @@
+evaluation,unweighted_auc,weighted_auc
+Training rows scored by all-data model,0.8736400678414825,0.8520096886806869
+"Checkerboard: train on train, evaluate test",0.7240881537800306,0.7055642796053508
+"Reversed checkerboard: train on test, evaluate train",0.6514424071316289,0.6381570099005367
